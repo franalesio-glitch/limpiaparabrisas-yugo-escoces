@@ -60,6 +60,20 @@ El cálculo es el mismo, con h₂ = 40 mm y otra constante entre la leva y la es
 
 Las dos levas reciben el mismo movimiento de la varilla, así que la diferencia sale de h. Con una h más chica, la escobilla barre más, pero también se mueve más rápido y con más aceleración.
 
+### Comparación con SolidWorks
+
+Comparé el cálculo con un estudio de movimiento del ensamble en SolidWorks: 5 segundos y 1500 cuadros, con la manivela a 35 rpm.
+
+![Velocidad angular de las dos levas: los puntos de SolidWorks caen sobre las líneas del cálculo](imagenes/comparacion-solidworks.png)
+
+| | Derecha: cálculo | Derecha: SolidWorks | Izquierda: cálculo | Izquierda: SolidWorks |
+|---|---|---|---|---|
+| Ángulo de barrido | 116,73° | 116,74° | 90,00° | 90,00° |
+| Velocidad angular máxima | 5,95 rad/s | 5,95 rad/s | 3,67 rad/s | 3,67 rad/s |
+| Aceleración angular máxima | 26,00 rad/s² | 26,01 rad/s² | 11,82 rad/s² | 11,83 rad/s² |
+
+Los máximos difieren en menos de 0,1 %. En todo el recorrido, las curvas se separan menos de 1 % del valor máximo. La velocidad y la aceleración de SolidWorks salen de derivar el ángulo de cada leva, cuadro por cuadro.
+
 ## Cómo evolucionó el diseño
 
 En la primera versión, h medía 10,1 mm. El barrido era de 152° y, en los extremos, la fuerza que empujaba la varilla de costado era unas 4 veces la fuerza útil (r/h, sin contar la fricción). Así, la varilla podía trabarse.
@@ -69,7 +83,6 @@ Para la segunda versión levanté los ejes, alargué las levas y agregué las do
 ## Qué falta
 
 - Dar juego a las guías y más margen a las ranuras, para poder fabricarlo.
-- Comparar las curvas con un estudio de movimiento de SolidWorks.
 - Calcular las fuerzas y elegir los materiales.
 
 ## Archivos
@@ -77,3 +90,7 @@ Para la segunda versión levanté los ejes, alargué las levas y agregué las do
 - [`calculos/Cinematica_limpiaparabrisas.pdf`](calculos/Cinematica_limpiaparabrisas.pdf): el análisis completo, para leer sin Mathematica.
 - [`calculos/Cinematica_limpiaparabrisas.nb`](calculos/Cinematica_limpiaparabrisas.nb): el notebook original (Mathematica 13.1).
 - [`cad/`](cad/): el ensamble (`Limpiaparabrisa.SLDASM`) y sus 8 piezas (SolidWorks 2023).
+
+## Autoría
+
+Hice el diseño mecánico, el modelo y el cálculo. Usé Claude, una IA, para revisar las cuentas, hacer las figuras y redactar los textos.
