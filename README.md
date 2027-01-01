@@ -36,6 +36,18 @@ $$\vec{v}_B = \vec{\Omega} \times \vec{r}_{OB}$$
 
 $$\vec{a}_B = \vec{\alpha} \times \vec{r}_{OB} + \vec{\Omega} \times (\vec{\Omega} \times \vec{r}_{OB})$$
 
+El vector $\vec{r}_{OB}$ va del eje de la leva a la punta de la escobilla. Como giran juntos, su ángulo con la horizontal es el de la leva menos una constante, $\beta(t) = \pi/2 + \Phi(t) - 0{,}237$:
+
+![Ángulo de la leva y de la escobilla derecha](imagenes/escobilla-derecha.png)
+
+### Lado izquierdo
+
+El cálculo es el mismo, con h₂ = 40 mm y otra constante entre la leva y la escobilla. En la primera figura, α es un ángulo, no la aceleración angular.
+
+![Geometría y velocidades en la leva izquierda](imagenes/leva-izquierda.png)
+
+![Ángulo de la leva y de la escobilla izquierda](imagenes/escobilla-izquierda.png)
+
 ## Resultados
 
 | | Derecha | Izquierda |
@@ -64,4 +76,4 @@ Para la segunda versión levanté los ejes, alargué las levas y agregué las do
 
 - [`calculos/Cinematica_limpiaparabrisas.pdf`](calculos/Cinematica_limpiaparabrisas.pdf): el análisis completo, para leer sin Mathematica.
 - [`calculos/Cinematica_limpiaparabrisas.nb`](calculos/Cinematica_limpiaparabrisas.nb): el notebook original (Mathematica 13.1).
-- [`cad/`](cad/): el ensamble y las piezas (SolidWorks 2023).
+- [`cad/`](cad/): el ensamble (`Limpiaparabrisa.SLDASM`) y sus 8 piezas (SolidWorks 2023).
