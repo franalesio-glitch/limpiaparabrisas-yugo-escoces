@@ -64,15 +64,13 @@ Las dos levas reciben el mismo movimiento de la varilla, así que la diferencia 
 
 Comparé el cálculo con un estudio de movimiento del ensamble en SolidWorks: 5 segundos y 1500 cuadros, con la manivela a 35 rpm.
 
-![Velocidad angular de las dos levas: los puntos de SolidWorks caen sobre las líneas del cálculo](imagenes/comparacion-solidworks.png)
-
 | | Derecha: cálculo | Derecha: SolidWorks | Izquierda: cálculo | Izquierda: SolidWorks |
 |---|---|---|---|---|
 | Ángulo de barrido | 116,73° | 116,74° | 90,00° | 90,00° |
 | Velocidad angular máxima | 5,95 rad/s | 5,95 rad/s | 3,67 rad/s | 3,67 rad/s |
 | Aceleración angular máxima | 26,00 rad/s² | 26,01 rad/s² | 11,82 rad/s² | 11,83 rad/s² |
 
-Los máximos difieren en menos de 0,1 %. En todo el recorrido, las curvas se separan menos de 1 % del valor máximo. La velocidad y la aceleración de SolidWorks salen de derivar el ángulo de cada leva, cuadro por cuadro.
+Los máximos difieren en menos de 0,1 %. En todo el recorrido, la diferencia es de menos de 1 % del valor máximo. La velocidad y la aceleración de SolidWorks salen de derivar el ángulo de cada leva, cuadro por cuadro.
 
 ## Cómo evolucionó el diseño
 
