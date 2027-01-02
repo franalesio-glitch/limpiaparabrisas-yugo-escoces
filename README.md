@@ -136,4 +136,4 @@ Para la segunda versión levanté los ejes, alargué las levas y agregué las do
 
 ## Autoría
 
-Hice el diseño mecánico, el modelo y el cálculo. Usé Claude, una IA, para revisar las cuentas, hacer las figuras y redactar los textos.
+Hice el diseño mecánico, el modelo y el cálculo. Usé Claude, una IA, como guía en la dinámica y para revisar las cuentas, hacer las figuras y redactar los textos.
